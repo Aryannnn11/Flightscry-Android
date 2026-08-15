@@ -1,0 +1,18 @@
+<resources>
+
+    <string name="app_name">Flightscry</string>
+
+    <string name="upcoming_flight">Upcoming Flight</string>
+
+    <string name="flight_information">Flight Information</string>
+    <string name="flight_number">Flight SK 482</string>
+
+    <string name="departure">Departure</string>
+    <string name="departure_airport">MAA</string>
+    <string name="departure_time">10:30 AM</string>
+
+    <string name="arrival">Arrival</string>
+    <string name="arrival_airport">DEL</string>
+    <string name="arrival_time">1:20 PM</string>
+
+</resources>
